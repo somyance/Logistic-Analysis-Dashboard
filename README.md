@@ -1,8 +1,6 @@
 # Logistic-Analysis-Dashboard
 
-🚚 Excited to Share My Latest Power BI Dashboard Project – Logistics Analytics Dashboard 📊
-
-I recently built an end-to-end logistics analytics dashboard focused on improving operational efficiency, delivery performance, and fleet management for a logistics business.
+I built an end-to-end logistics analytics dashboard focused on improving operational efficiency, delivery performance, and fleet management for a logistics business.
 
 This project helped me strengthen my skills in data visualization, KPI analysis, and business storytelling using Power BI.
 
